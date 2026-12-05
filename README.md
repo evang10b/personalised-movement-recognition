@@ -27,6 +27,25 @@ How does the amount of individual-specific calibration data affect the classific
 
 Both initial models achieved 99.81% average accuracy. Although their predictions were identical, the personalised model generally achieved lower multiclass Brier scores.
 
+## How to Run
+
+The project was developed using Python in Google Colab.
+
+1. Open the notebook in the `notebooks` directory.
+2. Download the MHEALTH dataset from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/319/mhealth+dataset).
+3. Upload the dataset files to your Colab environment.
+4. Run the notebook cells in order.
+
+### Requirements
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+
+**Note:** The original dataset is not included in this repository. Please obtain it from its official source.
+
 ## Project Status
 
 Version 1: Initial general-versus-personalised model comparison completed.
