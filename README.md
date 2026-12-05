@@ -2,6 +2,9 @@
 
 ### Investigating Individual-Specific Calibration in Wearable Sensor-Based Machine Learning
 
+## Research notebook for more information
+[The Movement Lab](https://claude.ai/artifact/AxR7KVAAzP8qy1fKoydKCy)
+
 ## Overview
 
 This project investigates whether individual-specific calibration data can improve machine-learning-based movement classification.
